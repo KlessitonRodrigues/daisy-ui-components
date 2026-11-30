@@ -336,12 +336,12 @@ import { Switch } from '@apps/daisy-ui-storybook/components/common/common.switch
 <Switch label="Switch Label" checked />;
 ```
 
-### NavbarTop
+### Navbar
 
 ```tsx
-import { NavbarTop } from '@apps/daisy-ui-storybook/components/navbars/navbar.top';
+import { Navbar } from '@apps/daisy-ui-storybook/components/navbars/navbar';
 
-<NavbarTop
+<Navbar
   className="bg-blue text-white"
   leftComponent={
     <Row gap={4}>
@@ -361,6 +361,7 @@ import { NavbarTop } from '@apps/daisy-ui-storybook/components/navbars/navbar.to
   rightComponent={<UserInitials name="Joe Due" />}
 />;
 ```
+
 
 ### BarChart
 
@@ -501,87 +502,6 @@ import { ReadSettings } from '@apps/daisy-ui-storybook/components/settings/setti
 <ReadSettings />;
 ```
 
-### NavBar
-
-```tsx
-import { NavBar } from '@apps/daisy-ui-storybook/components/navbars/navbar.fixed';
-
-<NavBar title="App" userName="John Doe" userNotifications={5} />;
-```
-
-### ImageRightHeader
-
-```tsx
-import { ImageRightHeader } from '@apps/daisy-ui-storybook/components/showcase/showcase.image.right.header';
-
-<ImageRightHeader
-  title="Welcome"
-  description="Hello world"
-  imgSrc="/img.jpg"
-  buttonText="Start"
-  button2Text="Learn More"
-/>;
-```
-
-### CardListAndImagesSection
-
-```tsx
-import { CardListAndImagesSection } from '@apps/daisy-ui-storybook/components/showcase/showcase.card.list.images';
-
-<CardListAndImagesSection
-  title="Features"
-  description="Check out our features"
-  buttonText="View All"
-  features={[{ title: 'F1', description: 'Desc 1', imgSrc: '/f1.jpg' }]}
-/>;
-```
-
-### HorizontalCarouselSection
-
-```tsx
-import { HorizontalCarouselSection } from '@apps/daisy-ui-storybook/components/showcase/showcase.horizontal.carousel';
-
-<HorizontalCarouselSection
-  title="Testimonials"
-  items={[{ title: 'Great!', imageSrc: '/u1.jpg' }]}
-/>;
-```
-
-### SimpleFooter
-
-```tsx
-import { SimpleFooter } from '@apps/daisy-ui-storybook/components/showcase/showcase.simple.footer';
-
-<SimpleFooter companyName="Company" year={2026} companyEmail="info@company.com" />;
-```
-
-### CardListTimeline
-
-```tsx
-import { CardListTimeline } from '@apps/daisy-ui-storybook/components/showcase/showcase.card.timeline';
-
-<CardListTimeline items={[{ title: 'Event 1', description: 'Desc 1', imageSrc: '/img1.jpg' }]} />;
-```
-
-### CardListSection
-
-```tsx
-import { CardListSection } from '@apps/daisy-ui-storybook/components/showcase/showcase.card.list';
-
-<CardListSection
-  title="Services"
-  buttonText="More"
-  features={[{ title: 'S1', description: 'Desc 1' }]}
-/>;
-```
-
-### Carousel
-
-```tsx
-import { Carousel } from '@apps/daisy-ui-storybook/components/common/common.carousel';
-
-<Carousel items={[{ imgUrl: '/img1.jpg', content: <div>Content 1</div> }]} height={500} />;
-```
 
 ### TitleIcon
 
@@ -659,17 +579,6 @@ import { IconButton } from '@apps/daisy-ui-storybook/components/common/common.bu
 </IconButton>;
 ```
 
-### HorizontalCarousel
-
-```tsx
-import { HorizontalCarousel } from '@apps/daisy-ui-storybook/components/common/common.carousel.horizontal';
-
-<HorizontalCarousel
-  items={[{ imageSrc: '/1.jpg' }]}
-  selected={0}
-  handleChangeSelected={i => console.log(i)}
-/>;
-```
 
 ### SwapElements
 

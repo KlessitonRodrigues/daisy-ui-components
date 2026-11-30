@@ -2,14 +2,14 @@ import { twMerge } from 'tailwind-merge';
 
 import { Row } from '../common/common.container.flex';
 
-interface NavbarTopProps {
+interface NavbarProps {
   className?: string;
   leftComponent?: React.ReactNode;
   centerComponent?: React.ReactNode;
   rightComponent?: React.ReactNode;
 }
 
-export const NavbarTop = (props: NavbarTopProps) => {
+export const Navbar = (props: NavbarProps) => {
   const { className, leftComponent, centerComponent, rightComponent } = props;
 
   return (
