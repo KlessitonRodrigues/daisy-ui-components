@@ -7,7 +7,7 @@ export const Card = (props: CardProps) => {
   const { className, children, ...cardProps } = props;
 
   return (
-    <div className={twMerge('w-full card bg-bg1 border rounded-sm p-4', className)} {...cardProps}>
+    <div className={twMerge('w-full card border-sm rounded-sm p-4', className)} {...cardProps}>
       {children}
     </div>
   );
