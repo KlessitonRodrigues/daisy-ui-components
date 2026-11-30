@@ -41,6 +41,7 @@ The `daisyui` plugin generates utility classes from the theme tokens defined in 
 import { Card } from '@apps/daisy-ui-storybook/components/common/common.card';
 
 <Card>
+  // Root className: w-full card border-sm rounded-sm p-4
   <Text bold>Default Card</Text>
   <Text>
     Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo amet aperiam vel rerum facere sit
@@ -64,6 +65,7 @@ import { Text } from '@apps/daisy-ui-storybook/components/common/common.text';
 import { InputField } from '@apps/daisy-ui-storybook/components/common/common.input';
 
 <InputField
+  // Root className: fieldset w-full
   label="Input Label"
   type="text"
   size="md"
@@ -78,6 +80,7 @@ import { InputField } from '@apps/daisy-ui-storybook/components/common/common.in
 import { AreaInputField } from '@apps/daisy-ui-storybook/components/common/common.input.area';
 
 <AreaInputField
+  // Root className: fieldset w-full
   label="Input Label"
   size="md"
   error="input can't be empty"
@@ -91,6 +94,7 @@ import { AreaInputField } from '@apps/daisy-ui-storybook/components/common/commo
 import { CurrencyInputField } from '@apps/daisy-ui-storybook/components/common/common.input.currency';
 
 <CurrencyInputField
+  // Root className: fieldset w-full
   label="Input Label"
   size="md"
   error="input can't be empty"
@@ -120,6 +124,7 @@ import { RadioInputField } from '@apps/daisy-ui-storybook/components/common/comm
 import { SelectField } from '@apps/daisy-ui-storybook/components/common/common.input.select';
 
 <SelectField
+  // Root className: fieldset w-full
   label="Select Label"
   size="md"
   error="select can't be empty"
@@ -138,6 +143,7 @@ import { SelectField } from '@apps/daisy-ui-storybook/components/common/common.i
 import { Menu } from '@apps/daisy-ui-storybook/components/common/common.menu';
 
 <Menu
+  // Root className: menu w-full h-full min-w-60 bg-base-100
   items={[
     { icon: 'home', label: 'Home', href: '/' },
     { icon: 'settings', label: 'Settings', href: '/settings' },
@@ -152,6 +158,7 @@ import { Menu } from '@apps/daisy-ui-storybook/components/common/common.menu';
 import { DescriptionMenu } from '@apps/daisy-ui-storybook/components/common/common.menu.description';
 
 <DescriptionMenu
+  // Root className: menu w-full h-full gap-1 lg:min-w-md bg-base-100
   items={[
     { icon: 'home', label: 'Home', description: 'Go to the home page', href: '/' },
     {
@@ -193,6 +200,7 @@ import { Pagination } from '@apps/daisy-ui-storybook/components/common/common.pa
 import { Paper } from '@apps/daisy-ui-storybook/components/common/common.paper';
 
 <Paper>
+  // Root className: paper w-full space-y-4 rounded-sm bg-base-100 p-6 shadow-sm slide-up
   <Text bold>Default Paper</Text>
   <Text>
     Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo amet aperiam vel rerum facere sit
@@ -208,6 +216,7 @@ import { Paper } from '@apps/daisy-ui-storybook/components/common/common.paper';
 import { Row } from '@apps/daisy-ui-storybook/components/common/common.container.flex';
 
 <Row
+  // Root className: flex flex-row w-full
   gap={4}
   responsive="lg"
   flexX="center"
@@ -228,6 +237,7 @@ import { Row } from '@apps/daisy-ui-storybook/components/common/common.container
 import { Column } from '@apps/daisy-ui-storybook/components/common/common.container.flex';
 
 <Column
+  // Root className: w-full h-full flex flex-col
   gap={4}
   responsive="lg"
   flexX="center"
@@ -247,7 +257,9 @@ import { Column } from '@apps/daisy-ui-storybook/components/common/common.contai
 ```tsx
 import { SquareSkeleton } from '@apps/daisy-ui-storybook/components/common/common.skeleton.square';
 
-<SquareSkeleton className="w-60 h-60" show />;
+<SquareSkeleton 
+  // Root className: skeleton w-full h-40 rounded-sm
+  className="w-60 h-60" show />;
 ```
 
 ### Button
@@ -255,7 +267,9 @@ import { SquareSkeleton } from '@apps/daisy-ui-storybook/components/common/commo
 ```tsx
 import { Button } from '@apps/daisy-ui-storybook/components/common/common.button';
 
-<Button>Button 1</Button>;
+<Button
+  // Root className: btn rounded-sm
+>Button 1</Button>;
 ```
 
 ### ResponsiveButton
@@ -264,6 +278,7 @@ import { Button } from '@apps/daisy-ui-storybook/components/common/common.button
 import { ResponsiveButton } from '@apps/daisy-ui-storybook/components/common/common.responsive.buttons';
 
 <ResponsiveButton
+  // Root className: relative
   position="bottomRight"
   children={
     <Row responsive="lg">
@@ -281,6 +296,7 @@ import { ResponsiveButton } from '@apps/daisy-ui-storybook/components/common/com
 import { ResponsiveMenu } from '@apps/daisy-ui-storybook/components/common/common.responsive.menu';
 
 <ResponsiveMenu
+  // Root className: relative
   position="bottom"
   children={
     <Menu
@@ -319,6 +335,7 @@ import { StepBar } from '@apps/daisy-ui-storybook/components/common/common.step.
 import { Steps } from '@apps/daisy-ui-storybook/components/common/common.step';
 
 <Steps
+  // Root className: steps
   direction="horizontal"
   steps={[
     { label: 'Step 1', active: true },
@@ -342,6 +359,7 @@ import { Switch } from '@apps/daisy-ui-storybook/components/common/common.switch
 import { Navbar } from '@apps/daisy-ui-storybook/components/navbars/navbar';
 
 <Navbar
+  // Root className: topnavbar px-4 sticky shadow-xs top-0 z-40 backdrop-blur-xl bg-base-100-transparent
   className="bg-blue text-white"
   leftComponent={
     <Row gap={4}>
@@ -362,13 +380,13 @@ import { Navbar } from '@apps/daisy-ui-storybook/components/navbars/navbar';
 />;
 ```
 
-
 ### BarChart
 
 ```tsx
 import { BarChartComponent } from '@apps/daisy-ui-storybook/components/charts/chart.bar';
 
 <BarChartComponent
+  // Root className: min-h-120 p-4 border-sm border-default
   data={[
     { name: 'Jan', value: 30, value2: 20 },
     { name: 'Feb', value: 20, value2: 50 },
@@ -388,6 +406,7 @@ import { BarChartComponent } from '@apps/daisy-ui-storybook/components/charts/ch
 import { LineChartComponent } from '@apps/daisy-ui-storybook/components/charts/chart.line';
 
 <LineChartComponent
+  // Root className: min-h-120 p-4 border-sm border-default
   data={[
     { name: 'Jan', value: 30, value2: 20 },
     { name: 'Feb', value: 20, value2: 50 },
@@ -407,6 +426,7 @@ import { LineChartComponent } from '@apps/daisy-ui-storybook/components/charts/c
 import { PieChartComponent } from '@apps/daisy-ui-storybook/components/charts/chart.pie';
 
 <PieChartComponent
+  // Root className: min-h-120 p-4 border-sm border-default
   data={[
     { name: 'Jan', value: 30 },
     { name: 'Feb', value: 20 },
@@ -425,6 +445,7 @@ import { PieChartComponent } from '@apps/daisy-ui-storybook/components/charts/ch
 import { RadarChartComponent } from '@apps/daisy-ui-storybook/components/charts/chart.radar';
 
 <RadarChartComponent
+  // Root className: min-h-120 p-4 border-sm border-default
   data={[
     { name: 'Jan', value: 30, value2: 20 },
     { name: 'Feb', value: 20, value2: 50 },
@@ -444,6 +465,7 @@ import { RadarChartComponent } from '@apps/daisy-ui-storybook/components/charts/
 import { RadialChartComponent } from '@apps/daisy-ui-storybook/components/charts/chart.radial';
 
 <RadialChartComponent
+  // Root className: min-h-120 p-4 border-sm border-default
   data={[
     { name: 'Jan', value: 30 },
     { name: 'Feb', value: 20 },
@@ -462,6 +484,7 @@ import { RadialChartComponent } from '@apps/daisy-ui-storybook/components/charts
 import { CurrencyCard } from '@apps/daisy-ui-storybook/components/cards/card.currency';
 
 <CurrencyCard
+  // Root className: w-full lg:max-w-70
   total="Total Revenue"
   percentage={12}
   amount="12,345"
@@ -475,7 +498,9 @@ import { CurrencyCard } from '@apps/daisy-ui-storybook/components/cards/card.cur
 ```tsx
 import { UserInitials } from '@apps/daisy-ui-storybook/components/users/user.avatar';
 
-<UserInitials name="Jane Doe" />;
+<UserInitials 
+  // Root className: h-9 w-9 min-w-9 min-h-9 rounded-full border-sm text-fg3
+  name="Jane Doe" />;
 ```
 
 ### ThemeSettings
@@ -483,7 +508,9 @@ import { UserInitials } from '@apps/daisy-ui-storybook/components/users/user.ava
 ```tsx
 import { ThemeSettings } from '@apps/daisy-ui-storybook/components/settings/settings.theme';
 
-<ThemeSettings />;
+<ThemeSettings 
+  // Root className: btn rounded-sm
+ />;
 ```
 
 ### LangSettings
@@ -491,7 +518,9 @@ import { ThemeSettings } from '@apps/daisy-ui-storybook/components/settings/sett
 ```tsx
 import { LangSettings } from '@apps/daisy-ui-storybook/components/settings/settings.lang';
 
-<LangSettings />;
+<LangSettings 
+  // Root className: btn rounded-sm
+ />;
 ```
 
 ### ReadSettings
@@ -502,13 +531,14 @@ import { ReadSettings } from '@apps/daisy-ui-storybook/components/settings/setti
 <ReadSettings />;
 ```
 
-
 ### TitleIcon
 
 ```tsx
 import { TitleIcon } from '@apps/daisy-ui-storybook/components/common/common.title.Icon';
 
-<TitleIcon title="Section Title" icon="settings" />;
+<TitleIcon 
+  // Root className: border-b pb-2 mb-2
+  title="Section Title" icon="settings" />;
 ```
 
 ### TabList
@@ -516,7 +546,9 @@ import { TitleIcon } from '@apps/daisy-ui-storybook/components/common/common.tit
 ```tsx
 import { TabList } from '@apps/daisy-ui-storybook/components/common/common.tab.nav';
 
-<TabList items={[{ label: 'Tab 1', icon: 'home', content: <div>Content 1</div> }]} />;
+<TabList 
+  // Root className: w-full
+  items={[{ label: 'Tab 1', icon: 'home', content: <div>Content 1</div> }]} />;
 ```
 
 ### InnerHTML
@@ -532,7 +564,9 @@ import { InnerHTML } from '@apps/daisy-ui-storybook/components/common/common.con
 ```tsx
 import { LoadScreen } from '@apps/daisy-ui-storybook/components/common/common.load.screen';
 
-<LoadScreen title="Loading..." />;
+<LoadScreen 
+  // Root className: absolute w-screen h-screen bg-black z-50
+  title="Loading..." />;
 ```
 
 ### Icons
@@ -540,7 +574,9 @@ import { LoadScreen } from '@apps/daisy-ui-storybook/components/common/common.lo
 ```tsx
 import { Icons } from '@apps/daisy-ui-storybook/components/common/common.icon';
 
-<Icons iconType="home" iconSize="1.2rem" />;
+<Icons 
+  // Root className: icon block
+  iconType="home" iconSize="1.2rem" />;
 ```
 
 ### Table
@@ -548,7 +584,9 @@ import { Icons } from '@apps/daisy-ui-storybook/components/common/common.icon';
 ```tsx
 import { Table } from '@apps/daisy-ui-storybook/components/common/common.table';
 
-<Table items={[{ id: 1, name: 'Test' }]} columns={[{ label: 'Name', key: 'name' }]} />;
+<Table 
+  // Root className: w-full
+  items={[{ id: 1, name: 'Test' }]} columns={[{ label: 'Name', key: 'name' }]} />;
 ```
 
 ### Page
@@ -557,6 +595,7 @@ import { Table } from '@apps/daisy-ui-storybook/components/common/common.table';
 import { Page } from '@apps/daisy-ui-storybook/components/common/common.container.page';
 
 <Page>
+  // Root className: flex flex-col items-center gap-2 pb-20 max-w-350 m-auto
   <div>Content</div>
 </Page>;
 ```
@@ -574,11 +613,12 @@ import { If } from '@apps/daisy-ui-storybook/components/common/common.container.
 ```tsx
 import { IconButton } from '@apps/daisy-ui-storybook/components/common/common.button.icon';
 
-<IconButton iconType="save" size="md">
+<IconButton 
+  // Root className: btn rounded-sm
+  iconType="save" size="md">
   Save
 </IconButton>;
 ```
-
 
 ### SwapElements
 
@@ -586,6 +626,7 @@ import { IconButton } from '@apps/daisy-ui-storybook/components/common/common.bu
 import { SwapElements } from '@apps/daisy-ui-storybook/components/common/common.swap.elements';
 
 <SwapElements
+  // Root className: swap
   active={false}
   swapEffect="rotate"
   offElement={<div>Off</div>}
@@ -598,7 +639,9 @@ import { SwapElements } from '@apps/daisy-ui-storybook/components/common/common.
 ```tsx
 import { PageSection } from '@apps/daisy-ui-storybook/components/common/common.container.section';
 
-<PageSection id="section1">
+<PageSection 
+  // Root className: w-full p-12 my-6
+  id="section1">
   <div>Content</div>
 </PageSection>;
 ```
@@ -609,6 +652,7 @@ import { PageSection } from '@apps/daisy-ui-storybook/components/common/common.c
 import { Chart } from '@apps/daisy-ui-storybook/components/common/common.container.chart';
 
 <Chart>
+  // Root className: min-h-120 p-4 border-sm border-default
   <div>Chart Content</div>
 </Chart>;
 ```
@@ -618,7 +662,9 @@ import { Chart } from '@apps/daisy-ui-storybook/components/common/common.contain
 ```tsx
 import { MaskInputField } from '@apps/daisy-ui-storybook/components/common/common.input.mask';
 
-<MaskInputField label="Phone" mask="(xx) xxxxx-xxxx" />;
+<MaskInputField 
+  // Root className: fieldset w-full
+  label="Phone" mask="(xx) xxxxx-xxxx" />;
 ```
 
 ### Badge
@@ -626,7 +672,9 @@ import { MaskInputField } from '@apps/daisy-ui-storybook/components/common/commo
 ```tsx
 import { Badge } from '@apps/daisy-ui-storybook/components/common/common.badge';
 
-<Badge content={5} color="red">
+<Badge 
+  // Root className: indicator
+  content={5} color="red">
   <div>Item</div>
 </Badge>;
 ```
@@ -636,7 +684,9 @@ import { Badge } from '@apps/daisy-ui-storybook/components/common/common.badge';
 ```tsx
 import { ImageBox } from '@apps/daisy-ui-storybook/components/common/ImageBox';
 
-<ImageBox src="/img.jpg" alt="Example" width={200} height={200} />;
+<ImageBox 
+  // Root className: w-full max-w-md md:max-w-4xl bg-gray-200 overflow-hidden
+  src="/img.jpg" alt="Example" width={200} height={200} />;
 ```
 
 ### Form
@@ -644,7 +694,9 @@ import { ImageBox } from '@apps/daisy-ui-storybook/components/common/ImageBox';
 ```tsx
 import { Form } from '@apps/daisy-ui-storybook/components/common/common.container.forms';
 
-<Form onSubmit={e => e.preventDefault()}>
+<Form 
+  // Root className: w-full h-full flex flex-col justify-start gap-4
+  onSubmit={e => e.preventDefault()}>
   <div>Inputs</div>
 </Form>;
 ```
@@ -654,7 +706,9 @@ import { Form } from '@apps/daisy-ui-storybook/components/common/common.containe
 ```tsx
 import { NotificationList } from '@apps/daisy-ui-storybook/components/common/common.notification';
 
-<NotificationList title="Alerts" notifications={[{ id: '1', message: 'Hello' }]} />;
+<NotificationList 
+  // Root className: p-4 bg-base-100 shadow-lg
+  title="Alerts" notifications={[{ id: '1', message: 'Hello' }]} />;
 ```
 
 ### Breadcumbs
@@ -662,7 +716,9 @@ import { NotificationList } from '@apps/daisy-ui-storybook/components/common/com
 ```tsx
 import { Breadcumbs } from '@apps/daisy-ui-storybook/components/common/common.breadcumbs';
 
-<Breadcumbs items={[{ label: 'Home', href: '/', icon: 'home' }]} />;
+<Breadcumbs 
+  // Root className: breadcrumbs text-sm bg-base-100 px-4 py-2 rounded-md shadow-sm
+  items={[{ label: 'Home', href: '/', icon: 'home' }]} />;
 ```
 
 ### Alert
@@ -670,7 +726,9 @@ import { Breadcumbs } from '@apps/daisy-ui-storybook/components/common/common.br
 ```tsx
 import { Alert } from '@apps/daisy-ui-storybook/components/common/common.alert';
 
-<Alert>This is an alert message</Alert>;
+<Alert 
+  // Root className: alert alert-success
+>This is an alert message</Alert>;
 ```
 
 ### Toastify
@@ -695,6 +753,7 @@ import { DataDisplay } from '@apps/daisy-ui-storybook/components/common/common.d
 import { SignInScreenV2 } from '@apps/daisy-ui-storybook/components/authetication/auth.signin.container';
 
 <SignInScreenV2
+  // Root className: flex w-full lg:h-full
   data={{ title: 'Welcome', bgImageUrl: '/bg.jpg' }}
   loginForm={<div>Form</div>}
   bgColors={{ from: 'red', to: 'blue' }}
@@ -707,6 +766,7 @@ import { SignInScreenV2 } from '@apps/daisy-ui-storybook/components/autheticatio
 import { SignInCarouselScreen } from '@apps/daisy-ui-storybook/components/authetication/auth.signin.container2';
 
 <SignInCarouselScreen
+  // Root className: flex w-full lg:h-full
   data={[{ title: 'Welcome', description: 'Hi', imgUrl: '/bg.jpg' }]}
   loginForm={<div>Form</div>}
   bgColors={{ from: 'red', to: 'blue' }}
