@@ -28,7 +28,7 @@ export const DescriptionMenu = (props: DescriptionMenuProps) => {
         return (
           <li key={index}>
             <Link href={item.href || ''} onClick={item.onClick}>
-              <div className={`border rounded-md p-2 w-10 ${activeItem}`}>
+              <div className={`border-sm rounded-md p-2 w-10 ${activeItem}`}>
                 <Icons iconType={item.icon} />
               </div>
               <Column flexX="start" gap={0}>

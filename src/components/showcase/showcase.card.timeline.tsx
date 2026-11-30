@@ -27,7 +27,7 @@ export const CardListTimeline = (props: CardListTimelineProps) => {
             flexX="center"
             responsive="md"
             className={twMerge(
-              'border rounded-md p-12 mb-8 max-w-4xl',
+              'border-sm rounded-md p-12 mb-8 max-w-4xl',
               index > 0 && (index % 2 === 0 ? 'line-top-left' : 'line-bottom-right'),
             )}
           >

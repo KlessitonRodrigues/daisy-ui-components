@@ -30,7 +30,7 @@ export const NotificationList = (props: NotificationListProps) => {
     }
 
     return notifications.map(notification => (
-      <Row key={notification.id} className={`border rounded-sm p-4 bg-bg2`}>
+      <Row key={notification.id} className={`border-sm rounded-sm p-4 bg-bg2`}>
         <Text size="sm" className="w-full">
           {notification.message}
         </Text>

@@ -16,7 +16,7 @@ export const HorizontalCarousel = (props: HorizontalCarouselProps) => {
 
   return (
     <Column gap={0}>
-      <Row className="relative max-w-5xl border rounded-md shadow-sm p-8" gap={0}>
+      <Row className="relative max-w-5xl border-sm rounded-md shadow-sm p-8" gap={0}>
         {items.map((item, index) => (
           <Column
             key={index}

@@ -24,7 +24,7 @@ export const Menu = (props: MenuProps) => {
       {items?.map((item, index) => (
         <li key={index}>
           <Link href={item.href || ''} onClick={item.onClick}>
-            <div className="w-8 h-8 border rounded-md p-1">
+            <div className="w-8 h-8 border-sm rounded-md p-1">
               <Icons iconType={item.icon} className="mr-2" />
             </div>
             <Text bold>{item.label}</Text>

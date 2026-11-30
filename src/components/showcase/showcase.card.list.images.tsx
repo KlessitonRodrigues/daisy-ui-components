@@ -41,7 +41,7 @@ export const CardListAndImagesSection = (props: CardListAndImagesSectionProps) =
 
       <Row responsive="lg" className="lg:items-stretch" gap={8}>
         {features.map((feature, index) => (
-          <Card key={index} className="border p-6 hover:bg-bg2 w-full max-w-120">
+          <Card key={index} className="border-sm p-6 hover:bg-bg2 w-full max-w-120">
             <Column flexX="start" gap={3}>
               <ImageBox height={400} src={feature.imgSrc} alt={feature.title} />
               <Text bold tag="h3" className="text-lg">

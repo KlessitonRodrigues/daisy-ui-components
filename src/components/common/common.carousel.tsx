@@ -21,12 +21,12 @@ export const Carousel = (props: CarouselProps) => {
             />
             <div className="relative z-10 w-full flex">{content}</div>
             <a href={`#slide${index === 0 ? items.length - 1 : index - 1}`}>
-              <div className="absolute top-4 right-6 text-white p-2 z-20 border rounded-full">
+              <div className="absolute top-4 right-6 text-white p-2 z-20 border-sm rounded-full">
                 <Icons iconType="upArrow" />
               </div>
             </a>
             <a href={`#slide${(index + 1) % items.length}`}>
-              <div className="absolute bottom-4 right-6 text-white p-2 z-20 border rounded-full">
+              <div className="absolute bottom-4 right-6 text-white p-2 z-20 border-sm rounded-full">
                 <Icons iconType="downArrow" />
               </div>
             </a>
