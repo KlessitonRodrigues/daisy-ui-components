@@ -21,7 +21,7 @@ export const SignInCarouselScreen = (props: SignInScreenV2Props) => {
 
   return (
     <div className="flex w-full lg:h-full" style={{ backgroundImage }}>
-      <div className="w-full m-auto lg:flex lg:max-w-340 bg-bg1 lg:shadow-lg lg:rounded-lg">
+      <div className="w-full m-auto lg:flex lg:max-w-340 bg-base-100 lg:shadow-lg lg:rounded-lg">
         <Carousel
           height="40rem"
           items={data.map(({ title, description, imgUrl }) => ({

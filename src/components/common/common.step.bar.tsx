@@ -16,8 +16,8 @@ const styleMap = {
     stepItem: 'h-10 w-1',
   },
   activeItem: {
-    true: 'bg-bg1',
-    false: 'bg-bg1 opacity-50',
+    true: 'bg-base-100',
+    false: 'bg-base-100 opacity-50',
   },
 };
 

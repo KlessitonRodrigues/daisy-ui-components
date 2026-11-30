@@ -17,7 +17,7 @@ export interface MenuProps extends HTMLAttributes<HTMLUListElement> {
 
 export const Menu = (props: MenuProps) => {
   const { className, items, ...menuProps } = props;
-  const classNames = [`menu w-full h-full min-w-60 bg-bg1 ${className}`];
+  const classNames = [`menu w-full h-full min-w-60 bg-base-100 ${className}`];
 
   return (
     <ul className={twMerge(...classNames)} {...menuProps}>

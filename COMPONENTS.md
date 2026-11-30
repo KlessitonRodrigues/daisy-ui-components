@@ -11,7 +11,7 @@ The global stylesheet centralizes all theme variables, base styles, and utility 
 - **Base body styles** — sets scrollbar colors, smooth scrolling, and the default light/dark body backgrounds.
 - **Skeleton loading** — `[data-loading]` attribute support with shimmer animation.
 - **Text color utilities** — `.text-main`, `.text-primary`, `.text-fg1`–`.text-fg4`, `.text-yellow`, `.text-red`, `.text-green`, `.text-gray`, `.text-blue`, `.text-white`, `.text-black`, `.text-dual-tone`.
-- **Background utilities** — `.bg-main`, `.bg-bg1`–`.bg-bg4`, `.bg-yellow`, `.bg-red`, `.bg-green`, `.bg-gray`, `.bg-blue`, `.bg-white`, `.bg-black`, `.bg-bg1-transparent`, plus `.hover:\:bg-*` variants.
+- **Background utilities** — `.bg-main`, `.bg-base-100`–`.bg-base-300`, `.bg-bg4`, `.bg-yellow`, `.bg-red`, `.bg-green`, `.bg-gray`, `.bg-blue`, `.bg-white`, `.bg-black`, `.bg-base-100-transparent`, plus `.hover:\:bg-*` variants.
 - **Border utilities** — `.border-sm`, `.border-md`, `.border-lg`.
 - **Shadow utilities** — `.shadow-xs`–`.shadow-xl`.
 - **Text divider** — `.text-divisor` with decorative borders.
@@ -26,9 +26,9 @@ The `daisyui` plugin generates utility classes from the theme tokens defined in 
 - **Sizes** — `.text-xs`, `.text-sm`, `.text-base`, `.text-lg`, `.text-xl`, `.text-2xl`, `.text-3xl`, `.text-4xl`
 - **Radius** — `.rounded-sm`, `.rounded-md`, `.rounded-lg`, `.rounded-xl`, `.rounded-2xl`
 - **Shadows** — `.shadow-xs`, `.shadow-sm`, `.shadow-md`, `.shadow-lg`, `.shadow-xl`
-- **Backgrounds** — `.bg-bg1`, `.bg-bg2`, `.bg-bg3`, `.bg-bg4`, `.bg-main`, `.bg-white`, `.bg-black`, `.bg-yellow`, `.bg-red`, `.bg-green`, `.bg-gray`, `.bg-blue`, `.bg-bg1-transparent`
+- **Backgrounds** — `.bg-base-100`, `.bg-base-200`, `.bg-base-300`, `.bg-bg4`, `.bg-main`, `.bg-white`, `.bg-black`, `.bg-yellow`, `.bg-red`, `.bg-green`, `.bg-gray`, `.bg-blue`, `.bg-base-100-transparent`
 - **Text colors** — `.text-main`, `.text-fg1`, `.text-fg2`, `.text-fg3`, `.text-fg4`, `.text-yellow`, `.text-red`, `.text-green`, `.text-gray`, `.text-blue`, `.text-white`, `.text-black`, `.text-dual-tone`
-- **Hover backgrounds** — `.hover:\:bg-bg1`, `.hover:\:bg-bg2`, `.hover:\:bg-bg3`, `.hover:\:bg-bg4`
+- **Hover backgrounds** — `.hover:\:bg-base-100`, `.hover:\:bg-base-200`, `.hover:\:bg-base-300`, `.hover:\:bg-bg4`
 - **Borders** — `.border-sm`, `.border-md`, `.border-lg`
 - **Transitions** — `.transition`
 - **Animations** — `.slide-down`, `.slide-left`, `.slide-up`, `.slide-up-delay-500`, `.slide-up-delay-1000`

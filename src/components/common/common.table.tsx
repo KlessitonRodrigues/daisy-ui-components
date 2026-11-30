@@ -31,7 +31,7 @@ export const Table = (props: TableProps) => {
 
   const tableRows = useMemo(() => {
     return items.map((item, index) => (
-      <tr key={index} className="hover:bg-bg3 cursor-pointer" onClick={() => onSelect?.(item)}>
+      <tr key={index} className="hover:bg-base-300 cursor-pointer" onClick={() => onSelect?.(item)}>
         {columns.map(column => (
           <td key={column.key} className={getResponsiveStyle(column.responsive)}>
             {column.render ? column.render(item) : item[column.key]}
@@ -44,7 +44,7 @@ export const Table = (props: TableProps) => {
   return (
     <div className="w-full">
       <table className="table">
-        <thead className="bg-bg2">
+        <thead className="bg-base-200">
           <tr>{tableTitles}</tr>
         </thead>
         <tbody data-loading={isLoading}>{tableRows}</tbody>

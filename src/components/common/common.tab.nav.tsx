@@ -33,7 +33,7 @@ export const TabList = (props: TabListProps) => {
 
   const tabOptions = useMemo(() => {
     return items.map((item, index) => {
-      const classNames = ['tab tabs-lg text-xs text-fg1 gap-1 hover:bg-bg2'];
+      const classNames = ['tab tabs-lg text-xs text-fg1 gap-1 hover:bg-base-200'];
       if (tabIndex === index) classNames.push('tab-active text-primary');
       if (item.disabled) classNames.push('tab-disabled');
       if (item.responsive) classNames.push('hidden', `${item.responsive}:flex`);

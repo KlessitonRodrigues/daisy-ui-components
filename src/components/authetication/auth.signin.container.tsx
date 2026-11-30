@@ -25,7 +25,7 @@ export const SignInScreenV2 = (props: SignInScreenV2Props) => {
 
   return (
     <div className="flex w-full lg:h-full" style={{ backgroundImage }}>
-      <div className="w-full m-auto lg:flex lg:max-w-340 bg-bg1 lg:shadow-lg lg:rounded-lg overflow-hidden">
+      <div className="w-full m-auto lg:flex lg:max-w-340 bg-base-100 lg:shadow-lg lg:rounded-lg overflow-hidden">
         <div className="w-full h-150 lg:h-auto p-8 bg-no-repeat bg-cover text-white relative">
           <div className="absolute inset-0 bg-no-repeat bg-center bg-cover" style={sectionImg} />
           <div className="relative z-10 h-full">

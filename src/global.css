@@ -198,13 +198,13 @@ textarea.hide-caret {
   background-color: var(--color-base-content);
 }
 
-.hover\:bg-bg1:hover {
+.hover\:bg-base-100:hover {
   background-color: var(--color-base-100);
 }
-.hover\:bg-bg2:hover {
+.hover\:bg-base-200:hover {
   background-color: var(--color-base-200);
 }
-.hover\:bg-bg3:hover {
+.hover\:bg-base-300:hover {
   background-color: var(--color-base-300);
 }
 .hover\:bg-bg4:hover {

@@ -20,7 +20,7 @@ export const Button = (props: ButtonProps) => {
     'btn rounded-sm',
     toCss(props.mode === 'ghost', 'btn-ghost'),
     toCss(props.mode === 'link', 'btn-link'),
-    toCss(props.mode === 'outline', 'btn-outline border-base-300 hover:bg-bg2'),
+    toCss(props.mode === 'outline', 'btn-outline border-base-300 hover:bg-base-200'),
     toCss(props.disabled, 'cursor-not-allowed opacity-50'),
     toCss(props.loading, 'cursor-not-allowed'),
     toCss(props.variant, `btn-${props.variant}`),

@@ -30,7 +30,7 @@ export const NotificationList = (props: NotificationListProps) => {
     }
 
     return notifications.map(notification => (
-      <Row key={notification.id} className={`border-sm rounded-sm p-4 bg-bg2`}>
+      <Row key={notification.id} className={`border-sm rounded-sm p-4 bg-base-200`}>
         <Text size="sm" className="w-full">
           {notification.message}
         </Text>
@@ -39,7 +39,7 @@ export const NotificationList = (props: NotificationListProps) => {
   }, [notifications, onRemove]);
 
   return (
-    <Column className="p-4 bg-bg1 shadow-lg">
+    <Column className="p-4 bg-base-100 shadow-lg">
       <Row>
         <Icons iconType="notification" iconSize="1.4rem" />
         <Text bold size="lg" className="w-full">

@@ -20,7 +20,7 @@ export const UserInitials = (props: UserInitialsProps) => {
   }, [name]);
 
   return (
-    <Row flexX="center" className="h-9 w-9 min-w-9 min-h-9 rounded-full bg-bg1 text-fg3">
+    <Row flexX="center" className="h-9 w-9 min-w-9 min-h-9 rounded-full border-sm text-fg3">
       <Text size="lg">{initials}</Text>
     </Row>
   );

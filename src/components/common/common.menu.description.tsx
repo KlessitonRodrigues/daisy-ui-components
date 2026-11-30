@@ -19,12 +19,12 @@ export interface DescriptionMenuProps extends HTMLAttributes<HTMLUListElement> {
 
 export const DescriptionMenu = (props: DescriptionMenuProps) => {
   const { className, items, ...menuProps } = props;
-  const classNames = [`menu w-full h-full gap-1 lg:min-w-md bg-bg1 ${className}`];
+  const classNames = [`menu w-full h-full gap-1 lg:min-w-md bg-base-100 ${className}`];
 
   return (
     <ul className={twMerge(...classNames)} {...menuProps}>
       {items?.map((item, index) => {
-        const activeItem = item.active ? 'bg-main text-white' : 'bg-bg1 text-fg1';
+        const activeItem = item.active ? 'bg-main text-white' : 'bg-base-100 text-fg1';
         return (
           <li key={index}>
             <Link href={item.href || ''} onClick={item.onClick}>
