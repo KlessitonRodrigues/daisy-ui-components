@@ -1,4 +1,5 @@
 import { Meta } from '@storybook/nextjs-vite';
+
 import { IconButton } from '../components/common/common.button.icon';
 
 type Story = Meta<typeof IconButton>;
@@ -10,10 +11,10 @@ export default {
 
 export const Default = {
   args: {
-    iconType: 'info',
+    iconType: 'email',
     iconSize: '1.2rem',
     children: 'Click Me',
     color: 'primary',
-    variant: 'square',
+    variant: 'wide',
   },
 } satisfies Story;
