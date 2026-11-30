@@ -1,6 +1,8 @@
 ## General Instructons
 
-- Use minimal words to reduce token and context usage
+- Use less words to reduce token and context usage
+- Split task into small steps
+- on changging multiple files, each file is a new step
 - File convention: <parent_folder>.<file_name>.ts
 - Keep agents.md and readme.md to update on change project structure
 - Commit small changes using "feat/update/fix/refactor/remove: <short_description>"
