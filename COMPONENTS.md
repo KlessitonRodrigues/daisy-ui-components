@@ -476,3 +476,330 @@ import { UserInitials } from '@apps/daisy-ui-storybook/components/users/user.ava
 
 <UserInitials name="Jane Doe" />;
 ```
+
+### ThemeSettings
+
+```tsx
+import { ThemeSettings } from '@apps/daisy-ui-storybook/components/settings/settings.theme';
+
+<ThemeSettings />;
+```
+
+### LangSettings
+
+```tsx
+import { LangSettings } from '@apps/daisy-ui-storybook/components/settings/settings.lang';
+
+<LangSettings />;
+```
+
+### ReadSettings
+
+```tsx
+import { ReadSettings } from '@apps/daisy-ui-storybook/components/settings/settings.load';
+
+<ReadSettings />;
+```
+
+### NavBar
+
+```tsx
+import { NavBar } from '@apps/daisy-ui-storybook/components/navbars/navbar.fixed';
+
+<NavBar title="App" userName="John Doe" userNotifications={5} />;
+```
+
+### ImageRightHeader
+
+```tsx
+import { ImageRightHeader } from '@apps/daisy-ui-storybook/components/showcase/showcase.image.right.header';
+
+<ImageRightHeader
+  title="Welcome"
+  description="Hello world"
+  imgSrc="/img.jpg"
+  buttonText="Start"
+  button2Text="Learn More"
+/>;
+```
+
+### CardListAndImagesSection
+
+```tsx
+import { CardListAndImagesSection } from '@apps/daisy-ui-storybook/components/showcase/showcase.card.list.images';
+
+<CardListAndImagesSection
+  title="Features"
+  description="Check out our features"
+  buttonText="View All"
+  features={[{ title: 'F1', description: 'Desc 1', imgSrc: '/f1.jpg' }]}
+/>;
+```
+
+### HorizontalCarouselSection
+
+```tsx
+import { HorizontalCarouselSection } from '@apps/daisy-ui-storybook/components/showcase/showcase.horizontal.carousel';
+
+<HorizontalCarouselSection
+  title="Testimonials"
+  items={[{ title: 'Great!', imageSrc: '/u1.jpg' }]}
+/>;
+```
+
+### SimpleFooter
+
+```tsx
+import { SimpleFooter } from '@apps/daisy-ui-storybook/components/showcase/showcase.simple.footer';
+
+<SimpleFooter companyName="Company" year={2026} companyEmail="info@company.com" />;
+```
+
+### CardListTimeline
+
+```tsx
+import { CardListTimeline } from '@apps/daisy-ui-storybook/components/showcase/showcase.card.timeline';
+
+<CardListTimeline items={[{ title: 'Event 1', description: 'Desc 1', imageSrc: '/img1.jpg' }]} />;
+```
+
+### CardListSection
+
+```tsx
+import { CardListSection } from '@apps/daisy-ui-storybook/components/showcase/showcase.card.list';
+
+<CardListSection
+  title="Services"
+  buttonText="More"
+  features={[{ title: 'S1', description: 'Desc 1' }]}
+/>;
+```
+
+### Carousel
+
+```tsx
+import { Carousel } from '@apps/daisy-ui-storybook/components/common/common.carousel';
+
+<Carousel items={[{ imgUrl: '/img1.jpg', content: <div>Content 1</div> }]} height={500} />;
+```
+
+### TitleIcon
+
+```tsx
+import { TitleIcon } from '@apps/daisy-ui-storybook/components/common/common.title.Icon';
+
+<TitleIcon title="Section Title" icon="settings" />;
+```
+
+### TabList
+
+```tsx
+import { TabList } from '@apps/daisy-ui-storybook/components/common/common.tab.nav';
+
+<TabList items={[{ label: 'Tab 1', icon: 'home', content: <div>Content 1</div> }]} />;
+```
+
+### InnerHTML
+
+```tsx
+import { InnerHTML } from '@apps/daisy-ui-storybook/components/common/common.container.innerHTML';
+
+<InnerHTML html="<p>Hello <b>World</b></p>" />;
+```
+
+### LoadScreen
+
+```tsx
+import { LoadScreen } from '@apps/daisy-ui-storybook/components/common/common.load.screen';
+
+<LoadScreen title="Loading..." />;
+```
+
+### Icons
+
+```tsx
+import { Icons } from '@apps/daisy-ui-storybook/components/common/common.icon';
+
+<Icons iconType="home" iconSize="1.2rem" />;
+```
+
+### Table
+
+```tsx
+import { Table } from '@apps/daisy-ui-storybook/components/common/common.table';
+
+<Table items={[{ id: 1, name: 'Test' }]} columns={[{ label: 'Name', key: 'name' }]} />;
+```
+
+### Page
+
+```tsx
+import { Page } from '@apps/daisy-ui-storybook/components/common/common.container.page';
+
+<Page>
+  <div>Content</div>
+</Page>;
+```
+
+### If
+
+```tsx
+import { If } from '@apps/daisy-ui-storybook/components/common/common.container.if';
+
+<If condition={true} true={<div>True</div>} false={<div>False</div>} />;
+```
+
+### IconButton
+
+```tsx
+import { IconButton } from '@apps/daisy-ui-storybook/components/common/common.button.icon';
+
+<IconButton iconType="save" size="md">
+  Save
+</IconButton>;
+```
+
+### HorizontalCarousel
+
+```tsx
+import { HorizontalCarousel } from '@apps/daisy-ui-storybook/components/common/common.carousel.horizontal';
+
+<HorizontalCarousel
+  items={[{ imageSrc: '/1.jpg' }]}
+  selected={0}
+  handleChangeSelected={i => console.log(i)}
+/>;
+```
+
+### SwapElements
+
+```tsx
+import { SwapElements } from '@apps/daisy-ui-storybook/components/common/common.swap.elements';
+
+<SwapElements
+  active={false}
+  swapEffect="rotate"
+  offElement={<div>Off</div>}
+  onElement={<div>On</div>}
+/>;
+```
+
+### PageSection
+
+```tsx
+import { PageSection } from '@apps/daisy-ui-storybook/components/common/common.container.section';
+
+<PageSection id="section1">
+  <div>Content</div>
+</PageSection>;
+```
+
+### Chart
+
+```tsx
+import { Chart } from '@apps/daisy-ui-storybook/components/common/common.container.chart';
+
+<Chart>
+  <div>Chart Content</div>
+</Chart>;
+```
+
+### MaskInputField
+
+```tsx
+import { MaskInputField } from '@apps/daisy-ui-storybook/components/common/common.input.mask';
+
+<MaskInputField label="Phone" mask="(xx) xxxxx-xxxx" />;
+```
+
+### Badge
+
+```tsx
+import { Badge } from '@apps/daisy-ui-storybook/components/common/common.badge';
+
+<Badge content={5} color="red">
+  <div>Item</div>
+</Badge>;
+```
+
+### ImageBox
+
+```tsx
+import { ImageBox } from '@apps/daisy-ui-storybook/components/common/ImageBox';
+
+<ImageBox src="/img.jpg" alt="Example" width={200} height={200} />;
+```
+
+### Form
+
+```tsx
+import { Form } from '@apps/daisy-ui-storybook/components/common/common.container.forms';
+
+<Form onSubmit={e => e.preventDefault()}>
+  <div>Inputs</div>
+</Form>;
+```
+
+### NotificationList
+
+```tsx
+import { NotificationList } from '@apps/daisy-ui-storybook/components/common/common.notification';
+
+<NotificationList title="Alerts" notifications={[{ id: '1', message: 'Hello' }]} />;
+```
+
+### Breadcumbs
+
+```tsx
+import { Breadcumbs } from '@apps/daisy-ui-storybook/components/common/common.breadcumbs';
+
+<Breadcumbs items={[{ label: 'Home', href: '/', icon: 'home' }]} />;
+```
+
+### Alert
+
+```tsx
+import { Alert } from '@apps/daisy-ui-storybook/components/common/common.alert';
+
+<Alert>This is an alert message</Alert>;
+```
+
+### Toastify
+
+```tsx
+import { Toastify } from '@apps/daisy-ui-storybook/components/common/common.toastify';
+
+<Toastify />;
+```
+
+### DataDisplay
+
+```tsx
+import { DataDisplay } from '@apps/daisy-ui-storybook/components/common/common.display.data';
+
+<DataDisplay label="Name" value="John Doe" direction="row" />;
+```
+
+### SignInScreenV2
+
+```tsx
+import { SignInScreenV2 } from '@apps/daisy-ui-storybook/components/authetication/auth.signin.container';
+
+<SignInScreenV2
+  data={{ title: 'Welcome', bgImageUrl: '/bg.jpg' }}
+  loginForm={<div>Form</div>}
+  bgColors={{ from: 'red', to: 'blue' }}
+/>;
+```
+
+### SignInCarouselScreen
+
+```tsx
+import { SignInCarouselScreen } from '@apps/daisy-ui-storybook/components/authetication/auth.signin.container2';
+
+<SignInCarouselScreen
+  data={[{ title: 'Welcome', description: 'Hi', imgUrl: '/bg.jpg' }]}
+  loginForm={<div>Form</div>}
+  bgColors={{ from: 'red', to: 'blue' }}
+/>;
+```
