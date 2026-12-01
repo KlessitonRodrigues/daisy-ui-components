@@ -1,5 +1,5 @@
 {
-  "name": "@apps/daisy-ui-storybook",
+  "name": "@services/daisy-ui-storybook",
   "version": "1.0.0",
   "main": "./src/index.tsx",
   "types": "./src/index.tsx",

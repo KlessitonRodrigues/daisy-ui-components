@@ -39,9 +39,6 @@ export * from './components/common/common.responsive.buttons';
 export * from './components/common/ImageBox';
 
 // Components
-export * from './components/authetication/auth.signin.container3';
-export * from './components/authetication/auth.signin.container';
-export * from './components/authetication/auth.signin.container2';
 export * from './components/charts/chart.bar';
 export * from './components/charts/chart.line';
 export * from './components/charts/chart.pie';
@@ -49,14 +46,6 @@ export * from './components/charts/chart.radar';
 export * from './components/charts/chart.radial';
 export * from './components/cards/card.currency';
 export * from './components/users/user.avatar';
-export * from './components/navbars/navbar.fixed';
-export * from './components/navbars/navbar.top';
-export * from './components/showcase/showcase.image.right.header';
-export * from './components/showcase/showcase.card.list.images';
-export * from './components/showcase/showcase.card.list';
-export * from './components/showcase/showcase.horizontal.carousel';
-export * from './components/showcase/showcase.card.timeline';
-export * from './components/showcase/showcase.simple.footer';
 export * from './components/settings/settings.load';
 export * from './components/settings/settings.lang';
 export * from './components/settings/settings.theme';

@@ -113,9 +113,9 @@ body.dark {
   --skeleton-base: #4b5563;
   --skeleton-shimmer: #6b7280;
   --tab-bg: #1d2125;
-  --border-sm: var(#ffffff22);
-  --border-md: var(#ffffff80);
-  --border-lg: var(#ffffffbf);
+  --border-sm: #ffffff22;
+  --border-md: #ffffff80;
+  --border-lg: #ffffffbf;
 }
 
 input.hide-caret,

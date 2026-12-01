@@ -16,7 +16,7 @@ export const Switch = (props: SwitchProps) => {
   const { label, checked, beforeElement, afterElement, onChange } = props;
 
   return (
-    <Row>
+    <Row className="w-fit">
       <Text size="sm">{label}</Text>
       {beforeElement}
       <label className="toggle toggle-md border-sm">
