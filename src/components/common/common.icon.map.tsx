@@ -70,6 +70,7 @@ export const IconMap = {
   play: <Pi.PiPlayBold size={'100%'} />,
   pause: <Pi.PiPauseBold size={'100%'} />,
   stop: <Pi.PiStopBold size={'100%'} />,
+  webm: <Pi.PiFileVideoBold size={'100%'} />,
   translate: <Pi.PiTranslateBold size={'100%'} />,
   rotate: <Pi.PiArrowsLeftRight size={'100%'} />,
   wallet: <Pi.PiWalletBold size={'100%'} />,
