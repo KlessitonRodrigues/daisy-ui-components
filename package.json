@@ -6,7 +6,7 @@
   "license": "MIT",
   "private": true,
   "scripts": {
-    "dev": "storybook dev -p 6006",
+    "dev": "storybook dev -p 6006 --no-open",
     "build": "storybook build"
   },
   "dependencies": {
@@ -15,7 +15,7 @@
     "react-dom": "^19.2.8"
   },
   "devDependencies": {
-    "@chromatic-com/storybook": "latest",
+    "@chromatic-com/storybook": "^5.6.1",
     "@storybook/addon-a11y": "^10.5.10",
     "@storybook/addon-docs": "^10.5.10",
     "@storybook/addon-vitest": "^10.5.10",
@@ -27,7 +27,7 @@
     "@vitest/browser-playwright": "latest",
     "@vitest/coverage-v8": "latest",
     "daisyui": "^5.6.16",
-    "playwright": "latest",
+    "playwright": "^1.65.2",
     "prettier": "^3.9.6",
     "react-icons": "^5.7.0",
     "react-is": "^19.2.8",
@@ -37,7 +37,7 @@
     "tailwind-merge": "^3.4.1",
     "tailwindcss": "^4.3.2",
     "typescript": "7.0.2",
-    "vite": "latest",
+    "vite": "^8.4.1",
     "vitest": "latest"
   },
   "exports": {

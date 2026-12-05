@@ -39,11 +39,6 @@ export * from './components/common/common.responsive.buttons';
 export * from './components/common/ImageBox';
 
 // Components
-export * from './components/charts/chart.bar';
-export * from './components/charts/chart.line';
-export * from './components/charts/chart.pie';
-export * from './components/charts/chart.radar';
-export * from './components/charts/chart.radial';
 export * from './components/cards/card.currency';
 export * from './components/users/user.avatar';
 export * from './components/settings/settings.load';
